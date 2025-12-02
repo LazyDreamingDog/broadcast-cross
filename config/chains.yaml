@@ -1,0 +1,40 @@
+chains:
+  - chain_id: 12018
+    chain_name: "Ethereum"
+    rpc_url: "http://localhost:8545"
+    gateway_ip: "127.0.0.1"
+    gateway_port: 9081
+    
+  - chain_id: 13018
+    chain_name: "ChainMaker"
+    rpc_url: "http://localhost:12301"
+    gateway_ip: "127.0.0.1"
+    gateway_port: 9082
+    
+  - chain_id: 14018
+    chain_name: "Bubi"
+    rpc_url: "http://localhost:16002"
+    gateway_ip: "127.0.0.1"
+    gateway_port: 9083
+    
+  - chain_id: 15018
+    chain_name: "H2Chain"
+    rpc_url: "http://localhost:8888"
+    gateway_ip: "127.0.0.1"
+    gateway_port: 9084
+    
+  - chain_id: 16018
+    chain_name: "Fabric"
+    rpc_url: "http://localhost:7051"
+    gateway_ip: "127.0.0.1"
+    gateway_port: 9085
+    
+  - chain_id: 17018
+    chain_name: "FISCO-BCOS"
+    rpc_url: "http://localhost:8170"
+    gateway_ip: "127.0.0.1"
+    gateway_port: 9086
+
+broadcaster:
+  ip: "127.0.0.1"
+  port: 38088
